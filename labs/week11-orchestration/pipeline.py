@@ -28,7 +28,7 @@ LAB = Path(__file__).resolve().parent      # so paths work from any folder
 
 # YOUR CODE (Part 3): give this task 3 retries, 2 seconds apart.
 # Hint: @task(retries=___, retry_delay_seconds=___)
-@task
+@task(retries=3, retry_delay_seconds=2)
 def ingest(path):
     """Read one new batch of deliveries."""
     if os.environ.get("FLAKY") == "1" and task_run.run_count <= 2:
@@ -42,7 +42,8 @@ def ingest(path):
 def validate(df):
     """Stop the chain if the new batch breaks the data contract (src/checks.py)."""
     found = problems(df)          # a list of messages; an empty list means the data is fine
-    # YOUR CODE (Part 2): if found is not empty, stop the chain by raising an error that lists the problems.
+    if found:
+        raise ValueError("data check failed: " + "; ".join(found))
     # Hint (fill the blanks):
     #     if ___:
     #         raise ValueError("data check failed: " + "; ".join(___))
@@ -78,8 +79,7 @@ def register(model, auc, run_date):
     (LAB / "models" / "versions").mkdir(exist_ok=True)
     joblib.dump(model, LAB / "models" / "versions" / f"model_{run_date}.joblib")
     # Part 5 problem: every run ADDS one more line to the same file.
-    with open(LAB / "runs" / "history.csv", "a") as f:
-        f.write(f"{run_date},{auc:.4f},{decision['decision']}\n")
+    (LAB / "runs" / f"decision_{run_date}.json").write_text(json.dumps(decision, indent=2))
     # YOUR CODE (Part 5): delete the two lines above and write one file per run date instead.
     # Hint (fill the blanks):
     #     (LAB / "runs" / f"___{run_date}.json").write_text(json.dumps(___, indent=2))
@@ -90,7 +90,9 @@ def register(model, auc, run_date):
 def delivery_pipeline(batch="batches/batch_good.csv", run_date=None):
     run_date = run_date or date.today().isoformat()
     new = ingest(batch)
-    # YOUR CODE (Part 2): call the other three tasks in order, passing each result on.
+    ok = validate(new)
+    model, auc = train(ok)
+    register(model, auc, run_date)
     # Hint (same shape as the line above; fill the blanks):
     #     ok = validate(___)
     #     model, auc = train(___)
