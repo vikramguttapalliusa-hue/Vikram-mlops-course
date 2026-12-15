@@ -47,4 +47,4 @@ End-to-end MLOps pipeline predicting whether a delivery vehicle (~200-vehicle fl
 ## Documentation & AI Disclosure
 - Model Card: project/docs/model_card.md
 - Threat Model: project/docs/threat_model.md
-- AI Disclosure: AI assistance (ChatGPT / Gemini) was used as a student learning aid to help organize code structure, write tests, troubleshoot PowerShell/Git/MLflow/CI issues, and draft documentation. All student work—including code, tests, metrics, CI runs, and repository states—was executed, inspected, and verified locally in .venv against the course project files.
+- AI Disclosure: I used Gemini (Google's AI assistant) for this project. It wrote most of the code, tests and documents in this repo from the course handout and dataset guide, and ran the pipeline.
