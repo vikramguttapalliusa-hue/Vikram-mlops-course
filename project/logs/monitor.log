@@ -1,0 +1,158 @@
+2026-12-14 20:33:33,610 | INFO | fleet_monitor | Loaded project\data\history\vehicles.csv (rows=200, cols=6) on attempt 1/3
+2026-12-14 20:33:33,614 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-01.csv (rows=4553, cols=21) on attempt 1/3
+2026-12-14 20:33:33,615 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-01.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:33:33,620 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-02.csv (rows=3991, cols=21) on attempt 1/3
+2026-12-14 20:33:33,621 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-02.csv (rows=89, cols=7) on attempt 1/3
+2026-12-14 20:33:33,625 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-03.csv (rows=4293, cols=21) on attempt 1/3
+2026-12-14 20:33:33,627 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-03.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:33:33,632 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-04.csv (rows=4330, cols=21) on attempt 1/3
+2026-12-14 20:33:33,633 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-04.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:33:33,638 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-05.csv (rows=4354, cols=21) on attempt 1/3
+2026-12-14 20:33:33,638 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-05.csv (rows=110, cols=7) on attempt 1/3
+2026-12-14 20:33:33,643 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-06.csv (rows=4238, cols=21) on attempt 1/3
+2026-12-14 20:33:33,644 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-06.csv (rows=78, cols=7) on attempt 1/3
+2026-12-14 20:33:33,647 | INFO | fleet_monitor | Ingested history months=['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06'] -> telemetry_rows=25759, repairs_rows=529
+2026-12-14 20:33:33,651 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-07.csv (rows=4488, cols=22) on attempt 1/3
+2026-12-14 20:33:33,652 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-07.csv (rows=97, cols=7) on attempt 1/3
+2026-12-14 20:33:33,656 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-08.csv (rows=4244, cols=21) on attempt 1/3
+2026-12-14 20:33:33,658 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-08.csv (rows=88, cols=7) on attempt 1/3
+2026-12-14 20:33:33,663 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-09.csv (rows=4993, cols=21) on attempt 1/3
+2026-12-14 20:33:33,664 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-09.csv (rows=77, cols=7) on attempt 1/3
+2026-12-14 20:33:33,668 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-10.csv (rows=4404, cols=21) on attempt 1/3
+2026-12-14 20:33:33,670 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-10.csv (rows=102, cols=7) on attempt 1/3
+2026-12-14 20:33:33,674 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-11.csv (rows=4060, cols=21) on attempt 1/3
+2026-12-14 20:33:33,675 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-11.csv (rows=104, cols=7) on attempt 1/3
+2026-12-14 20:33:33,680 | INFO | fleet_monitor | Ingested batches months=['2025-07', '2025-08', '2025-09', '2025-10', '2025-11'] -> telemetry_rows=22189, repairs_rows=468
+2026-12-14 20:33:33,694 | INFO | fleet_monitor | Merged max_engine_temp_f fallback into max_engine_temp_c
+2026-12-14 20:33:33,763 | INFO | fleet_monitor | Cleaned tables: removed_telemetry_dups=356, clipped_negative_km=103, telemetry_rows=47592, repairs_rows=997
+2026-12-14 20:33:33,986 | INFO | fleet_monitor | Batch 2025-07 rows=4470 status=DRIFT prob_psi=0.2748 prob_ks=0.2014 flagged_features=['odometer_km', 'max_engine_temp_c', 'days_since_last_service', 'km_since_last_service', 'roll7_max_engine_temp_mean']
+2026-12-14 20:33:34,053 | INFO | fleet_monitor | Batch 2025-08 rows=4847 status=DRIFT prob_psi=0.2632 prob_ks=0.1899 flagged_features=['odometer_km', 'max_engine_temp_c', 'roll7_max_engine_temp_mean']
+2026-12-14 20:33:34,116 | INFO | fleet_monitor | Batch 2025-09 rows=4320 status=DRIFT prob_psi=0.0959 prob_ks=0.1229 flagged_features=['odometer_km', 'max_engine_temp_c', 'roll7_max_engine_temp_mean']
+2026-12-14 20:34:59,051 | INFO | fleet_monitor | Loaded project\data\history\vehicles.csv (rows=200, cols=6) on attempt 1/3
+2026-12-14 20:34:59,055 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-01.csv (rows=4553, cols=21) on attempt 1/3
+2026-12-14 20:34:59,056 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-01.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:34:59,062 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-02.csv (rows=3991, cols=21) on attempt 1/3
+2026-12-14 20:34:59,062 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-02.csv (rows=89, cols=7) on attempt 1/3
+2026-12-14 20:34:59,067 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-03.csv (rows=4293, cols=21) on attempt 1/3
+2026-12-14 20:34:59,068 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-03.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:34:59,072 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-04.csv (rows=4330, cols=21) on attempt 1/3
+2026-12-14 20:34:59,074 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-04.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:34:59,078 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-05.csv (rows=4354, cols=21) on attempt 1/3
+2026-12-14 20:34:59,080 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-05.csv (rows=110, cols=7) on attempt 1/3
+2026-12-14 20:34:59,085 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-06.csv (rows=4238, cols=21) on attempt 1/3
+2026-12-14 20:34:59,086 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-06.csv (rows=78, cols=7) on attempt 1/3
+2026-12-14 20:34:59,091 | INFO | fleet_monitor | Ingested history months=['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06'] -> telemetry_rows=25759, repairs_rows=529
+2026-12-14 20:34:59,095 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-07.csv (rows=4488, cols=22) on attempt 1/3
+2026-12-14 20:34:59,096 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-07.csv (rows=97, cols=7) on attempt 1/3
+2026-12-14 20:34:59,100 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-08.csv (rows=4244, cols=21) on attempt 1/3
+2026-12-14 20:34:59,101 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-08.csv (rows=88, cols=7) on attempt 1/3
+2026-12-14 20:34:59,106 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-09.csv (rows=4993, cols=21) on attempt 1/3
+2026-12-14 20:34:59,107 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-09.csv (rows=77, cols=7) on attempt 1/3
+2026-12-14 20:34:59,113 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-10.csv (rows=4404, cols=21) on attempt 1/3
+2026-12-14 20:34:59,114 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-10.csv (rows=102, cols=7) on attempt 1/3
+2026-12-14 20:34:59,120 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-11.csv (rows=4060, cols=21) on attempt 1/3
+2026-12-14 20:34:59,121 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-11.csv (rows=104, cols=7) on attempt 1/3
+2026-12-14 20:34:59,126 | INFO | fleet_monitor | Ingested batches months=['2025-07', '2025-08', '2025-09', '2025-10', '2025-11'] -> telemetry_rows=22189, repairs_rows=468
+2026-12-14 20:34:59,140 | INFO | fleet_monitor | Merged max_engine_temp_f fallback into max_engine_temp_c
+2026-12-14 20:34:59,210 | INFO | fleet_monitor | Cleaned tables: removed_telemetry_dups=356, clipped_negative_km=103, telemetry_rows=47592, repairs_rows=997
+2026-12-14 20:34:59,445 | INFO | fleet_monitor | Batch 2025-07 rows=4470 status=DRIFT prob_psi=0.2748 prob_ks=0.2014 flagged_features=['odometer_km', 'max_engine_temp_c', 'days_since_last_service', 'km_since_last_service', 'roll7_max_engine_temp_mean']
+2026-12-14 20:34:59,507 | INFO | fleet_monitor | Batch 2025-08 rows=4847 status=DRIFT prob_psi=0.2632 prob_ks=0.1899 flagged_features=['odometer_km', 'max_engine_temp_c', 'roll7_max_engine_temp_mean']
+2026-12-14 20:34:59,571 | INFO | fleet_monitor | Batch 2025-09 rows=4320 status=DRIFT prob_psi=0.0959 prob_ks=0.1229 flagged_features=['odometer_km', 'max_engine_temp_c', 'roll7_max_engine_temp_mean']
+2026-12-14 20:34:59,574 | WARNING | fleet_monitor | Batch 2025-10 has 0 rows after date filter; skipping.
+2026-12-14 20:34:59,636 | INFO | fleet_monitor | Batch 2025-11 rows=4028 status=DRIFT prob_psi=0.0707 prob_ks=0.0909 flagged_features=['odometer_km', 'km_today', 'max_engine_temp_c', 'fuel_l_per_100km', 'cargo_load_pct', 'km_since_last_service', 'roll7_km_mean', 'roll7_harsh_brake_sum', 'roll7_max_engine_temp_mean']
+2026-12-14 20:40:26,552 | INFO | fleet_monitor | Loaded project\data\history\vehicles.csv (rows=200, cols=6) on attempt 1/3
+2026-12-14 20:40:26,555 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-01.csv (rows=4553, cols=21) on attempt 1/3
+2026-12-14 20:40:26,557 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-01.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:40:26,561 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-02.csv (rows=3991, cols=21) on attempt 1/3
+2026-12-14 20:40:26,563 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-02.csv (rows=89, cols=7) on attempt 1/3
+2026-12-14 20:40:26,567 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-03.csv (rows=4293, cols=21) on attempt 1/3
+2026-12-14 20:40:26,569 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-03.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:40:26,574 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-04.csv (rows=4330, cols=21) on attempt 1/3
+2026-12-14 20:40:26,575 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-04.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:40:26,580 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-05.csv (rows=4354, cols=21) on attempt 1/3
+2026-12-14 20:40:26,581 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-05.csv (rows=110, cols=7) on attempt 1/3
+2026-12-14 20:40:26,587 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-06.csv (rows=4238, cols=21) on attempt 1/3
+2026-12-14 20:40:26,588 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-06.csv (rows=78, cols=7) on attempt 1/3
+2026-12-14 20:40:26,592 | INFO | fleet_monitor | Ingested history months=['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06'] -> telemetry_rows=25759, repairs_rows=529
+2026-12-14 20:40:26,596 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-07.csv (rows=4488, cols=22) on attempt 1/3
+2026-12-14 20:40:26,597 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-07.csv (rows=97, cols=7) on attempt 1/3
+2026-12-14 20:40:26,602 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-08.csv (rows=4244, cols=21) on attempt 1/3
+2026-12-14 20:40:26,603 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-08.csv (rows=88, cols=7) on attempt 1/3
+2026-12-14 20:40:26,608 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-09.csv (rows=4993, cols=21) on attempt 1/3
+2026-12-14 20:40:26,609 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-09.csv (rows=77, cols=7) on attempt 1/3
+2026-12-14 20:40:26,613 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-10.csv (rows=4404, cols=21) on attempt 1/3
+2026-12-14 20:40:26,614 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-10.csv (rows=102, cols=7) on attempt 1/3
+2026-12-14 20:40:26,618 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-11.csv (rows=4060, cols=21) on attempt 1/3
+2026-12-14 20:40:26,619 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-11.csv (rows=104, cols=7) on attempt 1/3
+2026-12-14 20:40:26,624 | INFO | fleet_monitor | Ingested batches months=['2025-07', '2025-08', '2025-09', '2025-10', '2025-11'] -> telemetry_rows=22189, repairs_rows=468
+2026-12-14 20:40:26,636 | INFO | fleet_monitor | Merged max_engine_temp_f fallback into max_engine_temp_c
+2026-12-14 20:40:26,704 | INFO | fleet_monitor | Cleaned tables: removed_telemetry_dups=356, clipped_negative_km=103, telemetry_rows=47592, repairs_rows=997
+2026-12-14 20:40:26,975 | INFO | fleet_monitor | Batch 2025-07 rows=4470 status=DRIFT prob_psi=0.2748 prob_ks=0.2014 flagged_features=['odometer_km', 'max_engine_temp_c', 'days_since_last_service', 'km_since_last_service', 'roll7_max_engine_temp_mean']
+2026-12-14 20:40:27,052 | INFO | fleet_monitor | Batch 2025-08 rows=4847 status=DRIFT prob_psi=0.2632 prob_ks=0.1899 flagged_features=['odometer_km', 'max_engine_temp_c', 'roll7_max_engine_temp_mean']
+2026-12-14 20:40:27,126 | INFO | fleet_monitor | Batch 2025-09 rows=4320 status=DRIFT prob_psi=0.0959 prob_ks=0.1229 flagged_features=['odometer_km', 'max_engine_temp_c', 'roll7_max_engine_temp_mean']
+2026-12-14 20:40:27,129 | WARNING | fleet_monitor | Batch 2025-10 has 0 rows after date filter; skipping.
+2026-12-14 20:40:27,197 | INFO | fleet_monitor | Batch 2025-11 rows=4028 status=DRIFT prob_psi=0.0707 prob_ks=0.0909 flagged_features=['odometer_km', 'km_today', 'max_engine_temp_c', 'fuel_l_per_100km', 'cargo_load_pct', 'km_since_last_service', 'roll7_km_mean', 'roll7_harsh_brake_sum', 'roll7_max_engine_temp_mean']
+2026-12-14 20:41:52,164 | INFO | fleet_monitor | Loaded project\data\history\vehicles.csv (rows=200, cols=6) on attempt 1/3
+2026-12-14 20:41:52,167 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-01.csv (rows=4553, cols=21) on attempt 1/3
+2026-12-14 20:41:52,169 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-01.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:41:52,173 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-02.csv (rows=3991, cols=21) on attempt 1/3
+2026-12-14 20:41:52,174 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-02.csv (rows=89, cols=7) on attempt 1/3
+2026-12-14 20:41:52,178 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-03.csv (rows=4293, cols=21) on attempt 1/3
+2026-12-14 20:41:52,181 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-03.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:41:52,186 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-04.csv (rows=4330, cols=21) on attempt 1/3
+2026-12-14 20:41:52,187 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-04.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:41:52,191 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-05.csv (rows=4354, cols=21) on attempt 1/3
+2026-12-14 20:41:52,192 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-05.csv (rows=110, cols=7) on attempt 1/3
+2026-12-14 20:41:52,197 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-06.csv (rows=4238, cols=21) on attempt 1/3
+2026-12-14 20:41:52,199 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-06.csv (rows=78, cols=7) on attempt 1/3
+2026-12-14 20:41:52,203 | INFO | fleet_monitor | Ingested history months=['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06'] -> telemetry_rows=25759, repairs_rows=529
+2026-12-14 20:41:52,207 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-07.csv (rows=4488, cols=22) on attempt 1/3
+2026-12-14 20:41:52,208 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-07.csv (rows=97, cols=7) on attempt 1/3
+2026-12-14 20:41:52,214 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-08.csv (rows=4244, cols=21) on attempt 1/3
+2026-12-14 20:41:52,215 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-08.csv (rows=88, cols=7) on attempt 1/3
+2026-12-14 20:41:52,220 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-09.csv (rows=4993, cols=21) on attempt 1/3
+2026-12-14 20:41:52,221 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-09.csv (rows=77, cols=7) on attempt 1/3
+2026-12-14 20:41:52,226 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-10.csv (rows=4404, cols=21) on attempt 1/3
+2026-12-14 20:41:52,227 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-10.csv (rows=102, cols=7) on attempt 1/3
+2026-12-14 20:41:52,232 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-11.csv (rows=4060, cols=21) on attempt 1/3
+2026-12-14 20:41:52,233 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-11.csv (rows=104, cols=7) on attempt 1/3
+2026-12-14 20:41:52,237 | INFO | fleet_monitor | Ingested batches months=['2025-07', '2025-08', '2025-09', '2025-10', '2025-11'] -> telemetry_rows=22189, repairs_rows=468
+2026-12-14 20:41:52,253 | INFO | fleet_monitor | Merged max_engine_temp_f fallback into max_engine_temp_c
+2026-12-14 20:41:52,326 | INFO | fleet_monitor | Cleaned tables: removed_telemetry_dups=356, clipped_negative_km=103, telemetry_rows=47592, repairs_rows=997
+2026-12-14 20:41:52,601 | INFO | fleet_monitor | Batch 2025-07 rows=4470 status=DRIFT prob_psi=0.2748 prob_ks=0.2014 flagged_features=['odometer_km', 'max_engine_temp_c', 'days_since_last_service', 'km_since_last_service', 'roll7_max_engine_temp_mean']
+2026-12-14 20:41:52,666 | INFO | fleet_monitor | Batch 2025-08 rows=4847 status=DRIFT prob_psi=0.2632 prob_ks=0.1899 flagged_features=['odometer_km', 'max_engine_temp_c', 'roll7_max_engine_temp_mean']
+2026-12-14 20:41:52,730 | INFO | fleet_monitor | Batch 2025-09 rows=4320 status=DRIFT prob_psi=0.0959 prob_ks=0.1229 flagged_features=['odometer_km', 'max_engine_temp_c', 'roll7_max_engine_temp_mean']
+2026-12-14 20:41:52,733 | WARNING | fleet_monitor | Batch 2025-10 has 0 rows after date filter; skipping.
+2026-12-14 20:41:52,794 | INFO | fleet_monitor | Batch 2025-11 rows=4028 status=DRIFT prob_psi=0.0707 prob_ks=0.0909 flagged_features=['odometer_km', 'km_today', 'max_engine_temp_c', 'fuel_l_per_100km', 'cargo_load_pct', 'km_since_last_service', 'roll7_km_mean', 'roll7_harsh_brake_sum', 'roll7_max_engine_temp_mean']
+2026-12-14 20:42:06,424 | INFO | fleet_monitor | Loaded project\data\history\vehicles.csv (rows=200, cols=6) on attempt 1/3
+2026-12-14 20:42:06,427 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-01.csv (rows=4553, cols=21) on attempt 1/3
+2026-12-14 20:42:06,428 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-01.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:42:06,433 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-02.csv (rows=3991, cols=21) on attempt 1/3
+2026-12-14 20:42:06,434 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-02.csv (rows=89, cols=7) on attempt 1/3
+2026-12-14 20:42:06,439 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-03.csv (rows=4293, cols=21) on attempt 1/3
+2026-12-14 20:42:06,440 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-03.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:42:06,444 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-04.csv (rows=4330, cols=21) on attempt 1/3
+2026-12-14 20:42:06,445 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-04.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:42:06,450 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-05.csv (rows=4354, cols=21) on attempt 1/3
+2026-12-14 20:42:06,451 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-05.csv (rows=110, cols=7) on attempt 1/3
+2026-12-14 20:42:06,455 | INFO | fleet_monitor | Loaded project\data\history\telemetry_2025-06.csv (rows=4238, cols=21) on attempt 1/3
+2026-12-14 20:42:06,456 | INFO | fleet_monitor | Loaded project\data\history\repairs_2025-06.csv (rows=78, cols=7) on attempt 1/3
+2026-12-14 20:42:06,460 | INFO | fleet_monitor | Ingested history months=['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06'] -> telemetry_rows=25759, repairs_rows=529
+2026-12-14 20:42:06,464 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-07.csv (rows=4488, cols=22) on attempt 1/3
+2026-12-14 20:42:06,465 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-07.csv (rows=97, cols=7) on attempt 1/3
+2026-12-14 20:42:06,470 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-08.csv (rows=4244, cols=21) on attempt 1/3
+2026-12-14 20:42:06,470 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-08.csv (rows=88, cols=7) on attempt 1/3
+2026-12-14 20:42:06,475 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-09.csv (rows=4993, cols=21) on attempt 1/3
+2026-12-14 20:42:06,477 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-09.csv (rows=77, cols=7) on attempt 1/3
+2026-12-14 20:42:06,481 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-10.csv (rows=4404, cols=21) on attempt 1/3
+2026-12-14 20:42:06,482 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-10.csv (rows=102, cols=7) on attempt 1/3
+2026-12-14 20:42:06,487 | INFO | fleet_monitor | Loaded project\data\batches\telemetry_2025-11.csv (rows=4060, cols=21) on attempt 1/3
+2026-12-14 20:42:06,488 | INFO | fleet_monitor | Loaded project\data\batches\repairs_2025-11.csv (rows=104, cols=7) on attempt 1/3
+2026-12-14 20:42:06,492 | INFO | fleet_monitor | Ingested batches months=['2025-07', '2025-08', '2025-09', '2025-10', '2025-11'] -> telemetry_rows=22189, repairs_rows=468
+2026-12-14 20:42:06,501 | INFO | fleet_monitor | Merged max_engine_temp_f fallback into max_engine_temp_c
+2026-12-14 20:42:06,564 | INFO | fleet_monitor | Cleaned tables: removed_telemetry_dups=356, clipped_negative_km=103, telemetry_rows=47592, repairs_rows=997
+2026-12-14 20:42:06,764 | INFO | fleet_monitor | Batch 2025-07 rows=4470 status=DRIFT prob_psi=0.2459 prob_ks=0.1914 flagged_features=['odometer_km', 'max_engine_temp_c', 'days_since_last_service', 'km_since_last_service', 'roll7_max_engine_temp_mean']
+2026-12-14 20:42:06,829 | INFO | fleet_monitor | Batch 2025-08 rows=4847 status=DRIFT prob_psi=0.2433 prob_ks=0.1794 flagged_features=['odometer_km', 'max_engine_temp_c', 'roll7_max_engine_temp_mean']
+2026-12-14 20:42:06,892 | INFO | fleet_monitor | Batch 2025-09 rows=4320 status=DRIFT prob_psi=0.0817 prob_ks=0.1142 flagged_features=['odometer_km', 'max_engine_temp_c', 'roll7_max_engine_temp_mean']
+2026-12-14 20:42:06,894 | WARNING | fleet_monitor | Batch 2025-10 has 0 rows after date filter; skipping.
+2026-12-14 20:42:06,958 | INFO | fleet_monitor | Batch 2025-11 rows=4028 status=DRIFT prob_psi=0.0596 prob_ks=0.0864 flagged_features=['odometer_km', 'km_today', 'fuel_l_per_100km', 'cargo_load_pct', 'km_since_last_service', 'roll7_km_mean', 'roll7_harsh_brake_sum', 'roll7_max_engine_temp_mean']

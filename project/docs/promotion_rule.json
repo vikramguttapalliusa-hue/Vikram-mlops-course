@@ -1,0 +1,13 @@
+﻿{
+  "primary_cv_metric": "cv_pr_auc_mean",
+  "min_cv_pr_auc_gain": 0.015,
+  "max_val_roc_auc_drop": 0.005,
+  "max_val_f1_drop": 0.02,
+  "cv_splitter": {
+    "type": "RepeatedStratifiedKFold",
+    "n_splits": 5,
+    "n_repeats": 2,
+    "random_state": 42
+  },
+  "classification_threshold": 0.5
+}

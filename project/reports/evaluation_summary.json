@@ -1,0 +1,63 @@
+﻿{
+  "experiment_name": "fleet_14d_repair_prediction",
+  "tracking_uri": "sqlite:///project/mlflow.db",
+  "train_rows": 17668,
+  "val_rows": 5890,
+  "promotion_rule": {
+    "min_cv_pr_auc_gain": 0.015,
+    "max_val_roc_auc_drop": 0.005,
+    "max_val_f1_drop": 0.02,
+    "threshold": 0.5
+  },
+  "models": [
+    {
+      "model_name": "dummy_prior",
+      "cv_pr_auc_mean": 0.118576,
+      "cv_pr_auc_std": 1.6e-05,
+      "val_pr_auc": 0.113073,
+      "val_roc_auc": 0.5,
+      "val_f1": 0.0,
+      "val_precision": 0.0,
+      "val_recall": 0.0
+    },
+    {
+      "model_name": "logistic_regression",
+      "cv_pr_auc_mean": 0.230309,
+      "cv_pr_auc_std": 0.008848,
+      "val_pr_auc": 0.239751,
+      "val_roc_auc": 0.720308,
+      "val_f1": 0.315146,
+      "val_precision": 0.222154,
+      "val_recall": 0.542042
+    },
+    {
+      "model_name": "hist_gradient_boosting",
+      "cv_pr_auc_mean": 0.593661,
+      "cv_pr_auc_std": 0.024938,
+      "val_pr_auc": 0.287639,
+      "val_roc_auc": 0.721727,
+      "val_f1": 0.111565,
+      "val_precision": 0.594203,
+      "val_recall": 0.061562
+    }
+  ],
+  "promotion_decisions": [
+    {
+      "model_name": "dummy_prior",
+      "promoted": true,
+      "reason": "Initial baseline incumbent"
+    },
+    {
+      "model_name": "logistic_regression",
+      "promoted": true,
+      "reason": "cv_pr_auc_gain=+0.111733 (req>=+0.015000), val_roc_delta=+0.220308 (req>=-0.005000), val_f1_delta=+0.315146 (req>=-0.020000)"
+    },
+    {
+      "model_name": "hist_gradient_boosting",
+      "promoted": false,
+      "reason": "cv_pr_auc_gain=+0.363352 (req>=+0.015000), val_roc_delta=+0.001419 (req>=-0.005000), val_f1_delta=-0.203581 (req>=-0.020000)"
+    }
+  ],
+  "champion_model": "logistic_regression",
+  "champion_artifact": "project\\artifacts\\champion_model.joblib"
+}

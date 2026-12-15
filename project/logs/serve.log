@@ -1,0 +1,3 @@
+2026-12-14 20:30:55,261 | INFO | fleet_serve | Serving model=logistic_regression on http://127.0.0.1:8001
+2026-12-14 20:30:55,624 | INFO | fleet_serve | Served /predict batch_size=1 model=logistic_regression
+2026-12-14 20:30:55,627 | WARNING | fleet_serve | Bad /predict request: Request JSON must contain a 'records' list or be a list of dicts.

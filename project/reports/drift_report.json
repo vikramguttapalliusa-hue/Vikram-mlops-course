@@ -1,0 +1,576 @@
+{
+  "reference_dataset": "project\\data\\processed\\train_labeled.parquet",
+  "reference_rows": 17668,
+  "champion_model": "logistic_regression",
+  "thresholds": {
+    "psi_warn": 0.1,
+    "psi_drift": 0.25,
+    "ks_warn": 0.1,
+    "ks_drift": 0.2
+  },
+  "batches": [
+    {
+      "month": "2025-07",
+      "rows": 4470,
+      "overall_status": "DRIFT",
+      "drifted_or_warn_features": [
+        "odometer_km",
+        "max_engine_temp_c",
+        "days_since_last_service",
+        "km_since_last_service",
+        "roll7_max_engine_temp_mean"
+      ],
+      "prediction_monitoring": {
+        "psi": 0.245935,
+        "ks_stat": 0.19142,
+        "ks_pvalue": 0.0,
+        "ref_mean_prob": 0.447965,
+        "batch_mean_prob": 0.36691,
+        "ref_predicted_positive_rate": 0.381764,
+        "batch_predicted_positive_rate": 0.240045,
+        "status": "WARN"
+      },
+      "features": [
+        {
+          "feature": "odometer_km",
+          "psi": 0.111084,
+          "ks_stat": 0.068619,
+          "ks_pvalue": 0.0,
+          "ref_mean": 173208.4335,
+          "batch_mean": 183623.2525,
+          "status": "WARN"
+        },
+        {
+          "feature": "km_today",
+          "psi": 0.003679,
+          "ks_stat": 0.013494,
+          "ks_pvalue": 0.530032,
+          "ref_mean": 107.0345,
+          "batch_mean": 105.2199,
+          "status": "OK"
+        },
+        {
+          "feature": "max_engine_temp_c",
+          "psi": 1.179243,
+          "ks_stat": 0.423342,
+          "ks_pvalue": 0.0,
+          "ref_mean": 92.8278,
+          "batch_mean": 97.2268,
+          "status": "DRIFT"
+        },
+        {
+          "feature": "min_oil_pressure_kpa",
+          "psi": 0.011246,
+          "ks_stat": 0.040568,
+          "ks_pvalue": 2e-05,
+          "ref_mean": 251.6209,
+          "batch_mean": 252.9206,
+          "status": "OK"
+        },
+        {
+          "feature": "min_battery_v",
+          "psi": 0.003163,
+          "ks_stat": 0.016994,
+          "ks_pvalue": 0.263859,
+          "ref_mean": 10.0921,
+          "batch_mean": 9.484,
+          "status": "OK"
+        },
+        {
+          "feature": "fuel_l_per_100km",
+          "psi": 0.005207,
+          "ks_stat": 0.012604,
+          "ks_pvalue": 0.63761,
+          "ref_mean": 12.3673,
+          "batch_mean": 11.7084,
+          "status": "OK"
+        },
+        {
+          "feature": "active_fault_codes",
+          "psi": 0.000279,
+          "ks_stat": 0.007101,
+          "ks_pvalue": 0.993264,
+          "ref_mean": 0.2843,
+          "batch_mean": 0.2792,
+          "status": "OK"
+        },
+        {
+          "feature": "cargo_load_pct",
+          "psi": 0.002472,
+          "ks_stat": 0.015261,
+          "ks_pvalue": 0.373346,
+          "ref_mean": 41.3901,
+          "batch_mean": 41.6832,
+          "status": "OK"
+        },
+        {
+          "feature": "days_since_last_service",
+          "psi": 0.090004,
+          "ks_stat": 0.107702,
+          "ks_pvalue": 0.0,
+          "ref_mean": 86.6321,
+          "batch_mean": 77.3044,
+          "status": "WARN"
+        },
+        {
+          "feature": "km_since_last_service",
+          "psi": 0.069366,
+          "ks_stat": 0.12185,
+          "ks_pvalue": 0.0,
+          "ref_mean": 5740.0028,
+          "batch_mean": 5293.7912,
+          "status": "WARN"
+        },
+        {
+          "feature": "roll7_km_mean",
+          "psi": 0.009637,
+          "ks_stat": 0.031623,
+          "ks_pvalue": 0.00156,
+          "ref_mean": 106.8901,
+          "batch_mean": 105.3477,
+          "status": "OK"
+        },
+        {
+          "feature": "roll7_harsh_brake_sum",
+          "psi": 0.020695,
+          "ks_stat": 0.032019,
+          "ks_pvalue": 0.001302,
+          "ref_mean": 20.4997,
+          "batch_mean": 20.5092,
+          "status": "OK"
+        },
+        {
+          "feature": "roll7_max_engine_temp_mean",
+          "psi": 2.116002,
+          "ks_stat": 0.538564,
+          "ks_pvalue": 0.0,
+          "ref_mean": 92.6677,
+          "batch_mean": 96.8747,
+          "status": "DRIFT"
+        }
+      ]
+    },
+    {
+      "month": "2025-08",
+      "rows": 4847,
+      "overall_status": "DRIFT",
+      "drifted_or_warn_features": [
+        "odometer_km",
+        "max_engine_temp_c",
+        "roll7_max_engine_temp_mean"
+      ],
+      "prediction_monitoring": {
+        "psi": 0.243305,
+        "ks_stat": 0.179406,
+        "ks_pvalue": 0.0,
+        "ref_mean_prob": 0.447965,
+        "batch_mean_prob": 0.367742,
+        "ref_predicted_positive_rate": 0.381764,
+        "batch_predicted_positive_rate": 0.226532,
+        "status": "WARN"
+      },
+      "features": [
+        {
+          "feature": "odometer_km",
+          "psi": 0.170582,
+          "ks_stat": 0.081297,
+          "ks_pvalue": 0.0,
+          "ref_mean": 173208.4335,
+          "batch_mean": 184902.803,
+          "status": "WARN"
+        },
+        {
+          "feature": "km_today",
+          "psi": 0.001006,
+          "ks_stat": 0.011399,
+          "ks_pvalue": 0.701648,
+          "ref_mean": 107.0345,
+          "batch_mean": 105.8123,
+          "status": "OK"
+        },
+        {
+          "feature": "max_engine_temp_c",
+          "psi": 0.919857,
+          "ks_stat": 0.380133,
+          "ks_pvalue": 0.0,
+          "ref_mean": 92.8278,
+          "batch_mean": 95.8614,
+          "status": "DRIFT"
+        },
+        {
+          "feature": "min_oil_pressure_kpa",
+          "psi": 0.006046,
+          "ks_stat": 0.030325,
+          "ks_pvalue": 0.002107,
+          "ref_mean": 251.6209,
+          "batch_mean": 251.9453,
+          "status": "OK"
+        },
+        {
+          "feature": "min_battery_v",
+          "psi": 0.007922,
+          "ks_stat": 0.027037,
+          "ks_pvalue": 0.008834,
+          "ref_mean": 10.0921,
+          "batch_mean": 9.6906,
+          "status": "OK"
+        },
+        {
+          "feature": "fuel_l_per_100km",
+          "psi": 0.003331,
+          "ks_stat": 0.013255,
+          "ks_pvalue": 0.531374,
+          "ref_mean": 12.3673,
+          "batch_mean": 10.6607,
+          "status": "OK"
+        },
+        {
+          "feature": "active_fault_codes",
+          "psi": 0.001248,
+          "ks_stat": 0.014934,
+          "ks_pvalue": 0.360727,
+          "ref_mean": 0.2843,
+          "batch_mean": 0.2618,
+          "status": "OK"
+        },
+        {
+          "feature": "cargo_load_pct",
+          "psi": 0.001982,
+          "ks_stat": 0.015352,
+          "ks_pvalue": 0.328056,
+          "ref_mean": 41.3901,
+          "batch_mean": 40.8886,
+          "status": "OK"
+        },
+        {
+          "feature": "days_since_last_service",
+          "psi": 0.055012,
+          "ks_stat": 0.073839,
+          "ks_pvalue": 0.0,
+          "ref_mean": 86.6321,
+          "batch_mean": 80.0868,
+          "status": "OK"
+        },
+        {
+          "feature": "km_since_last_service",
+          "psi": 0.040156,
+          "ks_stat": 0.083946,
+          "ks_pvalue": 0.0,
+          "ref_mean": 5740.0028,
+          "batch_mean": 5482.8548,
+          "status": "OK"
+        },
+        {
+          "feature": "roll7_km_mean",
+          "psi": 0.005685,
+          "ks_stat": 0.013311,
+          "ks_pvalue": 0.50613,
+          "ref_mean": 106.8901,
+          "batch_mean": 105.6674,
+          "status": "OK"
+        },
+        {
+          "feature": "roll7_harsh_brake_sum",
+          "psi": 0.015912,
+          "ks_stat": 0.03332,
+          "ks_pvalue": 0.000419,
+          "ref_mean": 20.4997,
+          "batch_mean": 21.2408,
+          "status": "OK"
+        },
+        {
+          "feature": "roll7_max_engine_temp_mean",
+          "psi": 1.712587,
+          "ks_stat": 0.505216,
+          "ks_pvalue": 0.0,
+          "ref_mean": 92.6677,
+          "batch_mean": 96.3162,
+          "status": "DRIFT"
+        }
+      ]
+    },
+    {
+      "month": "2025-09",
+      "rows": 4320,
+      "overall_status": "DRIFT",
+      "drifted_or_warn_features": [
+        "odometer_km",
+        "max_engine_temp_c",
+        "roll7_max_engine_temp_mean"
+      ],
+      "prediction_monitoring": {
+        "psi": 0.081717,
+        "ks_stat": 0.114246,
+        "ks_pvalue": 0.0,
+        "ref_mean_prob": 0.447965,
+        "batch_mean_prob": 0.400979,
+        "ref_predicted_positive_rate": 0.381764,
+        "batch_predicted_positive_rate": 0.274537,
+        "status": "WARN"
+      },
+      "features": [
+        {
+          "feature": "odometer_km",
+          "psi": 0.218551,
+          "ks_stat": 0.089717,
+          "ks_pvalue": 0.0,
+          "ref_mean": 173208.4335,
+          "batch_mean": 187373.6189,
+          "status": "WARN"
+        },
+        {
+          "feature": "km_today",
+          "psi": 0.001405,
+          "ks_stat": 0.015744,
+          "ks_pvalue": 0.352206,
+          "ref_mean": 107.0345,
+          "batch_mean": 104.8313,
+          "status": "OK"
+        },
+        {
+          "feature": "max_engine_temp_c",
+          "psi": 0.78574,
+          "ks_stat": 0.352134,
+          "ks_pvalue": 0.0,
+          "ref_mean": 92.8278,
+          "batch_mean": 96.3416,
+          "status": "DRIFT"
+        },
+        {
+          "feature": "min_oil_pressure_kpa",
+          "psi": 0.009687,
+          "ks_stat": 0.040756,
+          "ks_pvalue": 2.4e-05,
+          "ref_mean": 251.6209,
+          "batch_mean": 248.6959,
+          "status": "OK"
+        },
+        {
+          "feature": "min_battery_v",
+          "psi": 0.005457,
+          "ks_stat": 0.030363,
+          "ks_pvalue": 0.003771,
+          "ref_mean": 10.0921,
+          "batch_mean": 11.0535,
+          "status": "OK"
+        },
+        {
+          "feature": "fuel_l_per_100km",
+          "psi": 0.003482,
+          "ks_stat": 0.022337,
+          "ks_pvalue": 0.067889,
+          "ref_mean": 12.3673,
+          "batch_mean": 13.6617,
+          "status": "OK"
+        },
+        {
+          "feature": "active_fault_codes",
+          "psi": 0.001013,
+          "ks_stat": 0.013732,
+          "ks_pvalue": 0.525014,
+          "ref_mean": 0.2843,
+          "batch_mean": 0.3014,
+          "status": "OK"
+        },
+        {
+          "feature": "cargo_load_pct",
+          "psi": 0.002072,
+          "ks_stat": 0.013896,
+          "ks_pvalue": 0.509637,
+          "ref_mean": 41.3901,
+          "batch_mean": 41.7273,
+          "status": "OK"
+        },
+        {
+          "feature": "days_since_last_service",
+          "psi": 0.020909,
+          "ks_stat": 0.031187,
+          "ks_pvalue": 0.002318,
+          "ref_mean": 86.6321,
+          "batch_mean": 85.7186,
+          "status": "OK"
+        },
+        {
+          "feature": "km_since_last_service",
+          "psi": 0.018897,
+          "ks_stat": 0.039663,
+          "ks_pvalue": 3.5e-05,
+          "ref_mean": 5740.0028,
+          "batch_mean": 5789.8354,
+          "status": "OK"
+        },
+        {
+          "feature": "roll7_km_mean",
+          "psi": 0.015027,
+          "ks_stat": 0.029246,
+          "ks_pvalue": 0.005171,
+          "ref_mean": 106.8901,
+          "batch_mean": 104.5164,
+          "status": "OK"
+        },
+        {
+          "feature": "roll7_harsh_brake_sum",
+          "psi": 0.008095,
+          "ks_stat": 0.02744,
+          "ks_pvalue": 0.010539,
+          "ref_mean": 20.4997,
+          "batch_mean": 20.9951,
+          "status": "OK"
+        },
+        {
+          "feature": "roll7_max_engine_temp_mean",
+          "psi": 1.380881,
+          "ks_stat": 0.459141,
+          "ks_pvalue": 0.0,
+          "ref_mean": 92.6677,
+          "batch_mean": 96.3947,
+          "status": "DRIFT"
+        }
+      ]
+    },
+    {
+      "month": "2025-11",
+      "rows": 4028,
+      "overall_status": "DRIFT",
+      "drifted_or_warn_features": [
+        "odometer_km",
+        "km_today",
+        "fuel_l_per_100km",
+        "cargo_load_pct",
+        "km_since_last_service",
+        "roll7_km_mean",
+        "roll7_harsh_brake_sum",
+        "roll7_max_engine_temp_mean"
+      ],
+      "prediction_monitoring": {
+        "psi": 0.059624,
+        "ks_stat": 0.086449,
+        "ks_pvalue": 0.0,
+        "ref_mean_prob": 0.447965,
+        "batch_mean_prob": 0.485324,
+        "ref_predicted_positive_rate": 0.381764,
+        "batch_predicted_positive_rate": 0.46574,
+        "status": "OK"
+      },
+      "features": [
+        {
+          "feature": "odometer_km",
+          "psi": 0.266603,
+          "ks_stat": 0.104654,
+          "ks_pvalue": 0.0,
+          "ref_mean": 173208.4335,
+          "batch_mean": 191948.7303,
+          "status": "DRIFT"
+        },
+        {
+          "feature": "km_today",
+          "psi": 0.296658,
+          "ks_stat": 0.223024,
+          "ks_pvalue": 0.0,
+          "ref_mean": 107.0345,
+          "batch_mean": 147.3313,
+          "status": "DRIFT"
+        },
+        {
+          "feature": "max_engine_temp_c",
+          "psi": 0.058866,
+          "ks_stat": 0.099837,
+          "ks_pvalue": 0.0,
+          "ref_mean": 92.8278,
+          "batch_mean": 93.2882,
+          "status": "OK"
+        },
+        {
+          "feature": "min_oil_pressure_kpa",
+          "psi": 0.022926,
+          "ks_stat": 0.062921,
+          "ks_pvalue": 0.0,
+          "ref_mean": 251.6209,
+          "batch_mean": 248.2831,
+          "status": "OK"
+        },
+        {
+          "feature": "min_battery_v",
+          "psi": 0.0076,
+          "ks_stat": 0.036766,
+          "ks_pvalue": 0.000339,
+          "ref_mean": 10.0921,
+          "batch_mean": 11.2191,
+          "status": "OK"
+        },
+        {
+          "feature": "fuel_l_per_100km",
+          "psi": 0.105668,
+          "ks_stat": 0.079703,
+          "ks_pvalue": 0.0,
+          "ref_mean": 12.3673,
+          "batch_mean": 12.8239,
+          "status": "WARN"
+        },
+        {
+          "feature": "active_fault_codes",
+          "psi": 0.001549,
+          "ks_stat": 0.017013,
+          "ks_pvalue": 0.295166,
+          "ref_mean": 0.2843,
+          "batch_mean": 0.3073,
+          "status": "OK"
+        },
+        {
+          "feature": "cargo_load_pct",
+          "psi": 2.08344,
+          "ks_stat": 0.357953,
+          "ks_pvalue": 0.0,
+          "ref_mean": 41.3901,
+          "batch_mean": 61.07,
+          "status": "DRIFT"
+        },
+        {
+          "feature": "days_since_last_service",
+          "psi": 0.047177,
+          "ks_stat": 0.070746,
+          "ks_pvalue": 0.0,
+          "ref_mean": 86.6321,
+          "batch_mean": 91.093,
+          "status": "OK"
+        },
+        {
+          "feature": "km_since_last_service",
+          "psi": 0.087171,
+          "ks_stat": 0.118078,
+          "ks_pvalue": 0.0,
+          "ref_mean": 5740.0028,
+          "batch_mean": 6467.7985,
+          "status": "WARN"
+        },
+        {
+          "feature": "roll7_km_mean",
+          "psi": 0.718758,
+          "ks_stat": 0.322577,
+          "ks_pvalue": 0.0,
+          "ref_mean": 106.8901,
+          "batch_mean": 140.906,
+          "status": "DRIFT"
+        },
+        {
+          "feature": "roll7_harsh_brake_sum",
+          "psi": 0.493554,
+          "ks_stat": 0.290002,
+          "ks_pvalue": 0.0,
+          "ref_mean": 20.4997,
+          "batch_mean": 29.5204,
+          "status": "DRIFT"
+        },
+        {
+          "feature": "roll7_max_engine_temp_mean",
+          "psi": 0.216391,
+          "ks_stat": 0.206506,
+          "ks_pvalue": 0.0,
+          "ref_mean": 92.6677,
+          "batch_mean": 93.2729,
+          "status": "DRIFT"
+        }
+      ]
+    }
+  ]
+}

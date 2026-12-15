@@ -1,0 +1,35 @@
+{
+  "completed_at_utc": "2026-12-15T02:42:06.964861+00:00",
+  "snapshot_version": "v3-pipeline-check",
+  "champion_model": "logistic_regression",
+  "monitored_batches": [
+    {
+      "month": "2025-07",
+      "rows": 4470,
+      "overall_status": "DRIFT",
+      "prob_psi": 0.245935,
+      "prob_ks": 0.19142
+    },
+    {
+      "month": "2025-08",
+      "rows": 4847,
+      "overall_status": "DRIFT",
+      "prob_psi": 0.243305,
+      "prob_ks": 0.179406
+    },
+    {
+      "month": "2025-09",
+      "rows": 4320,
+      "overall_status": "DRIFT",
+      "prob_psi": 0.081717,
+      "prob_ks": 0.114246
+    },
+    {
+      "month": "2025-11",
+      "rows": 4028,
+      "overall_status": "DRIFT",
+      "prob_psi": 0.059624,
+      "prob_ks": 0.086449
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+2026-12-14 20:41:55,119 | INFO | fleet_retrain | Loaded project\data\history\vehicles.csv (rows=200, cols=6) on attempt 1/3
+2026-12-14 20:41:55,123 | INFO | fleet_retrain | Loaded project\data\history\telemetry_2025-01.csv (rows=4553, cols=21) on attempt 1/3
+2026-12-14 20:41:55,124 | INFO | fleet_retrain | Loaded project\data\history\repairs_2025-01.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:41:55,128 | INFO | fleet_retrain | Loaded project\data\history\telemetry_2025-02.csv (rows=3991, cols=21) on attempt 1/3
+2026-12-14 20:41:55,129 | INFO | fleet_retrain | Loaded project\data\history\repairs_2025-02.csv (rows=89, cols=7) on attempt 1/3
+2026-12-14 20:41:55,133 | INFO | fleet_retrain | Loaded project\data\history\telemetry_2025-03.csv (rows=4293, cols=21) on attempt 1/3
+2026-12-14 20:41:55,137 | INFO | fleet_retrain | Loaded project\data\history\repairs_2025-03.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:41:55,141 | INFO | fleet_retrain | Loaded project\data\history\telemetry_2025-04.csv (rows=4330, cols=21) on attempt 1/3
+2026-12-14 20:41:55,142 | INFO | fleet_retrain | Loaded project\data\history\repairs_2025-04.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:41:55,146 | INFO | fleet_retrain | Loaded project\data\history\telemetry_2025-05.csv (rows=4354, cols=21) on attempt 1/3
+2026-12-14 20:41:55,147 | INFO | fleet_retrain | Loaded project\data\history\repairs_2025-05.csv (rows=110, cols=7) on attempt 1/3
+2026-12-14 20:41:55,151 | INFO | fleet_retrain | Loaded project\data\history\telemetry_2025-06.csv (rows=4238, cols=21) on attempt 1/3
+2026-12-14 20:41:55,152 | INFO | fleet_retrain | Loaded project\data\history\repairs_2025-06.csv (rows=78, cols=7) on attempt 1/3
+2026-12-14 20:41:55,156 | INFO | fleet_retrain | Ingested history months=['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06'] -> telemetry_rows=25759, repairs_rows=529
+2026-12-14 20:41:55,159 | INFO | fleet_retrain | Loaded project\data\batches\telemetry_2025-07.csv (rows=4488, cols=22) on attempt 1/3
+2026-12-14 20:41:55,160 | INFO | fleet_retrain | Loaded project\data\batches\repairs_2025-07.csv (rows=97, cols=7) on attempt 1/3
+2026-12-14 20:41:55,164 | INFO | fleet_retrain | Loaded project\data\batches\telemetry_2025-08.csv (rows=4244, cols=21) on attempt 1/3
+2026-12-14 20:41:55,165 | INFO | fleet_retrain | Loaded project\data\batches\repairs_2025-08.csv (rows=88, cols=7) on attempt 1/3
+2026-12-14 20:41:55,169 | INFO | fleet_retrain | Loaded project\data\batches\telemetry_2025-09.csv (rows=4993, cols=21) on attempt 1/3
+2026-12-14 20:41:55,170 | INFO | fleet_retrain | Loaded project\data\batches\repairs_2025-09.csv (rows=77, cols=7) on attempt 1/3
+2026-12-14 20:41:55,175 | INFO | fleet_retrain | Loaded project\data\batches\telemetry_2025-10.csv (rows=4404, cols=21) on attempt 1/3
+2026-12-14 20:41:55,176 | INFO | fleet_retrain | Loaded project\data\batches\repairs_2025-10.csv (rows=102, cols=7) on attempt 1/3
+2026-12-14 20:41:55,180 | INFO | fleet_retrain | Loaded project\data\batches\telemetry_2025-11.csv (rows=4060, cols=21) on attempt 1/3
+2026-12-14 20:41:55,180 | INFO | fleet_retrain | Loaded project\data\batches\repairs_2025-11.csv (rows=104, cols=7) on attempt 1/3
+2026-12-14 20:41:55,184 | INFO | fleet_retrain | Ingested batches months=['2025-07', '2025-08', '2025-09', '2025-10', '2025-11'] -> telemetry_rows=22189, repairs_rows=468
+2026-12-14 20:41:55,196 | INFO | fleet_retrain | Merged max_engine_temp_f fallback into max_engine_temp_c
+2026-12-14 20:41:55,261 | INFO | fleet_retrain | Cleaned tables: removed_telemetry_dups=356, clipped_negative_km=103, telemetry_rows=47592, repairs_rows=997
+2026-12-14 20:43:07,909 | INFO | fleet_retrain | Loaded project\data\history\vehicles.csv (rows=200, cols=6) on attempt 1/3
+2026-12-14 20:43:07,913 | INFO | fleet_retrain | Loaded project\data\history\telemetry_2025-01.csv (rows=4553, cols=21) on attempt 1/3
+2026-12-14 20:43:07,914 | INFO | fleet_retrain | Loaded project\data\history\repairs_2025-01.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:43:07,919 | INFO | fleet_retrain | Loaded project\data\history\telemetry_2025-02.csv (rows=3991, cols=21) on attempt 1/3
+2026-12-14 20:43:07,920 | INFO | fleet_retrain | Loaded project\data\history\repairs_2025-02.csv (rows=89, cols=7) on attempt 1/3
+2026-12-14 20:43:07,924 | INFO | fleet_retrain | Loaded project\data\history\telemetry_2025-03.csv (rows=4293, cols=21) on attempt 1/3
+2026-12-14 20:43:07,925 | INFO | fleet_retrain | Loaded project\data\history\repairs_2025-03.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:43:07,930 | INFO | fleet_retrain | Loaded project\data\history\telemetry_2025-04.csv (rows=4330, cols=21) on attempt 1/3
+2026-12-14 20:43:07,931 | INFO | fleet_retrain | Loaded project\data\history\repairs_2025-04.csv (rows=84, cols=7) on attempt 1/3
+2026-12-14 20:43:07,936 | INFO | fleet_retrain | Loaded project\data\history\telemetry_2025-05.csv (rows=4354, cols=21) on attempt 1/3
+2026-12-14 20:43:07,937 | INFO | fleet_retrain | Loaded project\data\history\repairs_2025-05.csv (rows=110, cols=7) on attempt 1/3
+2026-12-14 20:43:07,941 | INFO | fleet_retrain | Loaded project\data\history\telemetry_2025-06.csv (rows=4238, cols=21) on attempt 1/3
+2026-12-14 20:43:07,942 | INFO | fleet_retrain | Loaded project\data\history\repairs_2025-06.csv (rows=78, cols=7) on attempt 1/3
+2026-12-14 20:43:07,945 | INFO | fleet_retrain | Ingested history months=['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06'] -> telemetry_rows=25759, repairs_rows=529
+2026-12-14 20:43:07,949 | INFO | fleet_retrain | Loaded project\data\batches\telemetry_2025-07.csv (rows=4488, cols=22) on attempt 1/3
+2026-12-14 20:43:07,950 | INFO | fleet_retrain | Loaded project\data\batches\repairs_2025-07.csv (rows=97, cols=7) on attempt 1/3
+2026-12-14 20:43:07,954 | INFO | fleet_retrain | Loaded project\data\batches\telemetry_2025-08.csv (rows=4244, cols=21) on attempt 1/3
+2026-12-14 20:43:07,955 | INFO | fleet_retrain | Loaded project\data\batches\repairs_2025-08.csv (rows=88, cols=7) on attempt 1/3
+2026-12-14 20:43:07,960 | INFO | fleet_retrain | Loaded project\data\batches\telemetry_2025-09.csv (rows=4993, cols=21) on attempt 1/3
+2026-12-14 20:43:07,961 | INFO | fleet_retrain | Loaded project\data\batches\repairs_2025-09.csv (rows=77, cols=7) on attempt 1/3
+2026-12-14 20:43:07,966 | INFO | fleet_retrain | Loaded project\data\batches\telemetry_2025-10.csv (rows=4404, cols=21) on attempt 1/3
+2026-12-14 20:43:07,967 | INFO | fleet_retrain | Loaded project\data\batches\repairs_2025-10.csv (rows=102, cols=7) on attempt 1/3
+2026-12-14 20:43:07,971 | INFO | fleet_retrain | Loaded project\data\batches\telemetry_2025-11.csv (rows=4060, cols=21) on attempt 1/3
+2026-12-14 20:43:07,972 | INFO | fleet_retrain | Loaded project\data\batches\repairs_2025-11.csv (rows=104, cols=7) on attempt 1/3
+2026-12-14 20:43:07,977 | INFO | fleet_retrain | Ingested batches months=['2025-07', '2025-08', '2025-09', '2025-10', '2025-11'] -> telemetry_rows=22189, repairs_rows=468
+2026-12-14 20:43:07,989 | INFO | fleet_retrain | Merged max_engine_temp_f fallback into max_engine_temp_c
+2026-12-14 20:43:08,053 | INFO | fleet_retrain | Cleaned tables: removed_telemetry_dups=356, clipped_negative_km=103, telemetry_rows=47592, repairs_rows=997
+2026-12-14 20:43:18,613 | INFO | fleet_retrain | Retrain complete train_end=2025-08 val=2025-09 train_rows=34874 val_rows=4320 champion=logistic_regression

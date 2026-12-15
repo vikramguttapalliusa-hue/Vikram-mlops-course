@@ -1,0 +1,65 @@
+{
+  "retrained_at_utc": "2026-12-15T02:43:18.612873+00:00",
+  "train_end_month": "2025-08",
+  "val_month": "2025-09",
+  "train_rows": 34874,
+  "val_rows": 4320,
+  "incumbent_on_val": {
+    "present": true,
+    "model_name": "logistic_regression",
+    "val_pr_auc": 0.21041,
+    "val_roc_auc": 0.658063,
+    "val_f1": 0.297753
+  },
+  "selected_champion": "logistic_regression",
+  "models": [
+    {
+      "model_name": "dummy_prior",
+      "cv_pr_auc_mean": 0.116735,
+      "cv_pr_auc_std": 5.6e-05,
+      "val_pr_auc": 0.1375,
+      "val_roc_auc": 0.5,
+      "val_f1": 0.0,
+      "val_precision": 0.0,
+      "val_recall": 0.0
+    },
+    {
+      "model_name": "logistic_regression",
+      "cv_pr_auc_mean": 0.248447,
+      "cv_pr_auc_std": 0.0099,
+      "val_pr_auc": 0.219428,
+      "val_roc_auc": 0.669519,
+      "val_f1": 0.306803,
+      "val_precision": 0.208459,
+      "val_recall": 0.580808
+    },
+    {
+      "model_name": "hist_gradient_boosting",
+      "cv_pr_auc_mean": 0.551774,
+      "cv_pr_auc_std": 0.016456,
+      "val_pr_auc": 0.280323,
+      "val_roc_auc": 0.734765,
+      "val_f1": 0.147059,
+      "val_precision": 0.357143,
+      "val_recall": 0.092593
+    }
+  ],
+  "promotion_decisions": [
+    {
+      "model_name": "dummy_prior",
+      "promoted": true,
+      "reason": "Initial baseline incumbent"
+    },
+    {
+      "model_name": "logistic_regression",
+      "promoted": true,
+      "reason": "cv_pr_auc_gain=+0.131712 (req>=+0.015000), val_roc_delta=+0.169519 (req>=-0.005000), val_f1_delta=+0.306803 (req>=-0.020000)"
+    },
+    {
+      "model_name": "hist_gradient_boosting",
+      "promoted": false,
+      "reason": "cv_pr_auc_gain=+0.303327 (req>=+0.015000), val_roc_delta=+0.065246 (req>=-0.005000), val_f1_delta=-0.159744 (req>=-0.020000)"
+    }
+  ],
+  "artifact_path": "project\\artifacts\\champion_model.joblib"
+}
