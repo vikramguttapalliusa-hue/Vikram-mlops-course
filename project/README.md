@@ -1,4 +1,4 @@
-﻿# Fleet 14-Day Unplanned Repair Prediction - MLOps Pipeline
+# Fleet 14-Day Unplanned Repair Prediction - MLOps Pipeline
 
 End-to-end MLOps pipeline predicting whether a delivery vehicle (~200-vehicle fleet) will require an unplanned repair within 14 days, covering ingestion, validation, data versioning/rollback, preprocessing, model evaluation and promotion gating, HTTP serving, drift monitoring, gated retraining, unit/integration tests, and GitHub Actions CI.
 
@@ -47,4 +47,4 @@ End-to-end MLOps pipeline predicting whether a delivery vehicle (~200-vehicle fl
 ## Documentation & AI Disclosure
 - Model Card: project/docs/model_card.md
 - Threat Model: project/docs/threat_model.md
-- AI Disclosure: AI assistance (ChatGPT / Gemini) was used to help organize code structure, write tests, troubleshoot PowerShell/Git/MLflow/CI issues, and draft documentation. All code, tests, metrics, CI runs, and repository states were executed, inspected, and verified locally in .venv against the course project files.
+- AI Disclosure: AI assistance (ChatGPT / Gemini) was used as a student learning aid to help organize code structure, write tests, troubleshoot PowerShell/Git/MLflow/CI issues, and draft documentation. All student work—including code, tests, metrics, CI runs, and repository states—was executed, inspected, and verified locally in .venv against the course project files.
