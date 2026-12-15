@@ -1,27 +1,29 @@
-name: ci
+name: MLOps Pipeline CI
 
 on:
-  pull_request:
-    paths:
-      - "labs/week10-ci-cd/**"
   push:
-    paths:
-      - "labs/week10-ci-cd/**"
+    branches:
+      - "**"
+  pull_request:
+  workflow_dispatch:
 
 jobs:
   test:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: labs/week10-ci-cd
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
-          cache: pip
-          cache-dependency-path: labs/week10-ci-cd/requirements.txt
-      - name: Install requirements
-        run: pip install -r requirements.txt
-      - name: Run tests
-        run: pytest -q
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run unit and pipeline tests
+        run: |
+          python -m unittest discover -s project/tests -p "test_*.py" -v

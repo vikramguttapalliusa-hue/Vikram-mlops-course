@@ -1,9 +1,10 @@
 ﻿from __future__ import annotations
 
 import argparse
+import hmac
 import json
 import logging
-import threading
+import os
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -31,6 +32,15 @@ def setup_serve_logger(log_path: Path = Path("project/logs/serve.log")) -> loggi
     LOGGER.addHandler(fh)
     LOGGER.addHandler(sh)
     return LOGGER
+
+
+def _is_authorized(headers: Any, expected_api_key: str) -> bool:
+    if not expected_api_key:
+        return True
+    provided = (headers.get("X-API-Key") or "").strip()
+    if not provided:
+        return False
+    return hmac.compare_digest(provided, expected_api_key)
 
 
 class FleetPredictor:
@@ -106,7 +116,12 @@ class FleetPredictor:
         return results
 
 
-def build_handler(predictor: FleetPredictor) -> type[BaseHTTPRequestHandler]:
+def build_handler(
+    predictor: FleetPredictor,
+    api_key: str = "",
+) -> type[BaseHTTPRequestHandler]:
+    expected_key = api_key.strip()
+
     class FleetHandler(BaseHTTPRequestHandler):
         def _send_json(self, status_code: int, payload: dict[str, Any]) -> None:
             raw = json.dumps(payload, indent=2).encode("utf-8")
@@ -125,6 +140,7 @@ def build_handler(predictor: FleetPredictor) -> type[BaseHTTPRequestHandler]:
                         "model_name": predictor.model_name,
                         "threshold": predictor.threshold,
                         "artifact": str(predictor.artifact_path),
+                        "auth_enabled": bool(expected_key),
                         "timestamp_utc": datetime.now(timezone.utc).isoformat(),
                     },
                 )
@@ -134,6 +150,11 @@ def build_handler(predictor: FleetPredictor) -> type[BaseHTTPRequestHandler]:
         def do_POST(self) -> None:
             if self.path != "/predict":
                 self._send_json(404, {"error": f"Unknown path: {self.path}"})
+                return
+
+            if not _is_authorized(self.headers, expected_key):
+                LOGGER.warning("Unauthorized /predict request from %s", self.client_address)
+                self._send_json(401, {"error": "Unauthorized: missing or invalid X-API-Key"})
                 return
 
             content_len = int(self.headers.get("Content-Length", "0"))
@@ -175,11 +196,19 @@ def start_server(
     port: int = 8000,
     artifact_path: Path = Path("project/artifacts/champion_model.joblib"),
     log_path: Path = Path("project/logs/serve.log"),
+    api_key: str | None = None,
 ) -> ThreadingHTTPServer:
     setup_serve_logger(log_path)
     predictor = FleetPredictor(artifact_path=artifact_path)
-    server = ThreadingHTTPServer((host, port), build_handler(predictor))
-    LOGGER.info("Serving model=%s on http://%s:%d", predictor.model_name, host, port)
+    resolved_key = os.environ.get("API_KEY", "").strip() if api_key is None else api_key.strip()
+    server = ThreadingHTTPServer((host, port), build_handler(predictor, api_key=resolved_key))
+    LOGGER.info(
+        "Serving model=%s on http://%s:%d auth_enabled=%s",
+        predictor.model_name,
+        host,
+        port,
+        bool(resolved_key),
+    )
     return server
 
 
